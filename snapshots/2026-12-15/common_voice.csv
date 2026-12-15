@@ -1,0 +1,69 @@
+snapshot_date,measured_at,inali_name,canonical_glottocode,match_type,source,indicator,value,state,detail
+2026-12-15,2026-12-15T01:52:52Z,Akateko,west2635,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,amuzgo,amuz1254,many-to-one,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 3 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,Awakateko,agua1252,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,ayapaneco,taba1264,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,cora,cora1260,many-to-one,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 2 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,cucapá,coco1261,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,cuicateco,cuic1234,many-to-one,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,2,measured,2 of 2 codes covered: cut scripted 28.0: 10.09h validated; cux scripted 28.0: 10.26h validated
+2026-12-15,2026-12-15T01:52:52Z,chatino,core1263,many-to-one,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 6 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,chichimeco jonaz,chic1272,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,chinanteco,chin1484,many-to-one,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 14 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,chocholteco,choc1279,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,chontal de Oaxaca,tequ1244,many-to-one,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 2 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,chontal de Tabasco,taba1266,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,Chuj,chuj1250,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,ch'ol,chol1282,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,guarijío,huar1255,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,1,measured,1 of 1 codes covered: var scripted 28.0: 9.95h validated
+2026-12-15,2026-12-15T01:52:52Z,huasteco,huas1242,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,huave,huav1256,many-to-one,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 4 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,huichol,huic1243,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,1,measured,1 of 1 codes covered: hch spontaneous 6.0: 10.12h validated
+2026-12-15,2026-12-15T01:52:52Z,ixcateco,ixca1245,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,Ixil,ixil1251,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,Jakalteko,popt1235,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,Kaqchikel,kaqc1270,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,Kickapoo,kick1244,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,kiliwa,kili1268,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,kumiai,kumi1248,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,ku'ahl,,unresolved,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,unresolved,no code to match with
+2026-12-15,2026-12-15T01:52:52Z,K'iche',kich1262,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,lacandón,laca1243,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,Mam,mamm1241,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,matlatzinca,sanf1262,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,maya,yuca1254,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,mayo,mayo1264,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,mazahua,maza1293,many-to-one,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,1,measured,1 of 2 codes covered: mmc spontaneous 6.0: 11.23h validated
+2026-12-15,2026-12-15T01:52:52Z,mazateco,maza1295,many-to-one,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,1,measured,1 of 9 codes covered: mau scripted 28.0: 10.42h validated
+2026-12-15,2026-12-15T01:52:52Z,mixe,oaxa1241,many-to-one,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 7 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,mixteco,mixt1427,many-to-one,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,1,measured,1 of 52 codes covered: meh spontaneous 6.0: 10.05h validated
+2026-12-15,2026-12-15T01:52:52Z,náhuatl,azte1234,many-to-one,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,3,measured,3 of 29 codes covered: ncx scripted 28.0: 10.69h validated; nhi scripted 28.0: 0.05h validated; nlv scripted 28.0: 11.61h validated
+2026-12-15,2026-12-15T01:52:52Z,oluteco,olut1240,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,otomí,,unresolved,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 9 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,paipai,paip1241,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,pame,pame1260,many-to-one,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 2 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,pápago,toho1245,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,pima,pima1248,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,popoloca,popo1294,many-to-one,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 7 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,popoluca de la Sierra,high1276,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,qato'k,moch1257,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,Q'anjob'al,qanj1241,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,Q'eqchí',kekc1242,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,sayulteco,sayu1241,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,seri,seri1257,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,1,measured,1 of 1 codes covered: sei scripted 28.0: 10.08h validated
+2026-12-15,2026-12-15T01:52:52Z,tarahumara,tara1321,many-to-one,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,1,measured,1 of 5 codes covered: tar scripted 28.0: 9.97h validated
+2026-12-15,2026-12-15T01:52:52Z,tarasco,tara1323,many-to-one,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,1,measured,1 of 2 codes covered: pua scripted 28.0: 10.22h validated
+2026-12-15,2026-12-15T01:52:52Z,Teko,tekt1235,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,tepehua,tepe1243,many-to-one,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 3 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,tepehuano del norte,nort2959,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,tepehuano del sur,sout2975,many-to-one,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 2 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,texistepequeño,texi1237,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,tlahuica,atzi1235,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,tlapaneco,meph1234,many-to-one,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 4 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,tojolabal,tojo1241,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,totonaco,toto1252,many-to-one,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,1,measured,1 of 9 codes covered: top spontaneous 6.0: 9.94h validated
+2026-12-15,2026-12-15T01:52:52Z,triqui,triq1251,many-to-one,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 3 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,tseltal,tzel1254,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,tsotsil,tzot1259,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 1 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,yaqui,yaqu1251,exact,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,1,measured,1 of 1 codes covered: yaq scripted 28.0: 10.23h validated
+2026-12-15,2026-12-15T01:52:52Z,zapoteco,zapo1437,macrolanguage,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,,not-covered,none of 57 codes is a Common Voice locale
+2026-12-15,2026-12-15T01:52:52Z,zoque,,unresolved,"common-voice scripted 28.0 (2026-12-04), spontaneous 6.0 (2026-12-04)",speech_corpus,1,measured,1 of 4 codes covered: zoc scripted 28.0: 10.08h validated

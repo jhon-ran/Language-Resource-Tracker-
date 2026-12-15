@@ -1,0 +1,17 @@
+snapshot_date,inali_name,iso639_3,locale,release_kind,release_version,clips,users,validated_hours,state
+2026-12-15,cuicateco,cut,cut,scripted,28.0,5616,15,10.09,measured
+2026-12-15,cuicateco,cux,cux,scripted,28.0,9350,11,10.26,measured
+2026-12-15,guarijío,var,var,scripted,28.0,8006,12,9.95,measured
+2026-12-15,huichol,hch,hch,spontaneous,6.0,1553,10,10.12,measured
+2026-12-15,mazahua,mmc,mmc,spontaneous,6.0,871,12,11.23,measured
+2026-12-15,mazateco,mau,mau,scripted,28.0,6269,7,10.42,measured
+2026-12-15,mixteco,meh,meh,spontaneous,6.0,1057,16,10.05,measured
+2026-12-15,náhuatl,ncx,ncx,scripted,28.0,9509,41,10.69,measured
+2026-12-15,náhuatl,nhi,nhi,scripted,28.0,427,6,0.05,measured
+2026-12-15,náhuatl,nlv,nlv,scripted,28.0,6844,16,11.61,measured
+2026-12-15,seri,sei,sei,scripted,28.0,8310,17,10.08,measured
+2026-12-15,tarahumara,tar,tar,scripted,28.0,7922,17,9.97,measured
+2026-12-15,tarasco,pua,pua,scripted,28.0,8176,9,10.22,measured
+2026-12-15,totonaco,top,top,spontaneous,6.0,387,10,9.94,measured
+2026-12-15,yaqui,yaq,yaq,scripted,28.0,7771,5,10.23,measured
+2026-12-15,zoque,zoc,zoc,scripted,28.0,8951,13,10.08,measured
